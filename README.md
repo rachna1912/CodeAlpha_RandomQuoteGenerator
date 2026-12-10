@@ -4,7 +4,7 @@
 
 A minimal quote app that shows a random quote every time it opens, with a new one at the click of a button.
 
-🔗 **Live demo:** https://YOUR-GITHUB-USERNAME.github.io/CodeAlpha_RandomQuoteGenerator/
+🔗 **Live demo:** https://rachna1912.github.io/CodeAlpha_RandomQuoteGenerator/
 
 ![App screenshot](screenshot.png)
 
@@ -50,4 +50,4 @@ This is a **Progressive Web App**:
 No installation needed. Note: offline mode and the Install button only work when the app is served over **https** (for example the GitHub Pages live demo), not when it's opened as a local file.
 
 ## 👩‍💻 Author
-**Tanushree Muthukumar** – CodeAlpha App Development Intern
+**Rachna Muthukumar** – CodeAlpha App Development Intern
