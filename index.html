@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0f172a" />
+  <title>Daily Spark – Random Quote Generator</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <meta name="description" content="A fresh, inspiring quote every time you open it." />
+  <link rel="manifest" href="manifest.json" />
+  <link rel="icon" type="image/png" href="icons/icon-192.png" />
+  <link rel="apple-touch-icon" href="icons/icon-180.png" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-title" content="Daily Spark" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <header class="top">
+      <h1>✦ Daily Spark</h1>
+      <button class="icon-btn" id="favListBtn" title="Saved quotes">♥ <span id="favCount">0</span></button>
+    </header>
+
+    <!-- Category filter -->
+    <nav class="categories" id="categories" aria-label="Quote categories"></nav>
+
+    <!-- Quote card -->
+    <section class="quote-card" id="quoteCard" aria-live="polite">
+      <span class="tag" id="quoteTag">Motivation</span>
+      <span class="mark">“</span>
+      <blockquote id="quoteText">Loading a quote…</blockquote>
+      <p class="author">— <span id="quoteAuthor"></span></p>
+
+      <div class="actions">
+        <button class="icon-btn" id="copyBtn" title="Copy quote">⧉ Copy</button>
+        <button class="icon-btn" id="favBtn" title="Save quote">♡ Save</button>
+        <button class="icon-btn" id="shareBtn" title="Share quote">↗ Share</button>
+      </div>
+    </section>
+
+    <button class="new-btn" id="newQuoteBtn">✨ New Quote</button>
+    <p class="hint">Press <kbd>Space</kbd> or <kbd>N</kbd> for a new quote · <span id="seenCount">0</span> quotes seen</p>
+  </main>
+
+  <!-- Saved quotes panel -->
+  <aside class="drawer hidden" id="drawer">
+    <div class="drawer-panel">
+      <div class="drawer-head">
+        <h2>Saved Quotes</h2>
+        <button class="icon-btn" id="closeDrawer">✕</button>
+      </div>
+      <ul id="favList"></ul>
+    </div>
+  </aside>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="quotes.js"></script>
+  <script src="script.js"></script>
+  <script src="pwa.js" data-offset="24px" data-app="Daily Spark"></script>
+</body>
+</html>
